@@ -2004,3 +2004,21 @@ blockquote p {
     margin-right: 2rem;
   }
 }
+
+.head .picture {
+  max-width: 100%;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.head .picture .main-image {
+  width: 100%;
+}
+
+@media (max-width: 639px) {
+  .head .picture {
+    padding-left: 2rem;
+    padding-right: 1.5rem;
+  }
+}
