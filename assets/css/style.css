@@ -2022,3 +2022,10 @@ blockquote p {
     padding-right: 1.5rem;
   }
 }
+
+@media (min-width: 640px) {
+  .head .picture {
+    max-width: 85%;
+    margin-left: 0;
+  }
+}
